@@ -22,6 +22,30 @@ Het doel van MoGym is om het beheer van leden en trainingen eenvoudiger en overz
 - JavaScript
 - PDO
 
+## Ontwikkelingsproces
+
+### Mijn bijdrage
+Ik heb zelf gewerkt aan:
+- De PHP-backend.
+- De databaseverbinding met PDO.
+- De CRUD-functionaliteiten voor leden.
+- De HTML- en CSS-interface.
+
+### Gemaakte keuzes
+Ik heb gekozen voor PHP en MySQL omdat deze
+geschikt zijn voor het bouwen van een
+databasegestuurde webapplicatie.
+
+Ik heb PDO gebruikt om verbinding te maken
+met de database en SQL-query's uit te voeren.
+
+### Gebruik van AI en hulp
+Tijdens de ontwikkeling heb ik ChatGPT gebruikt
+om programmeerconcepten te begrijpen,
+foutmeldingen op te lossen en code te verbeteren.
+
+Ik heb de code zelf getest en aangepast.
+
 ## Projectstructuur
 
 ```text
