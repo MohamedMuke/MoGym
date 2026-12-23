@@ -1,0 +1,376 @@
+
+/* =========================
+   ALGEMENE INSTELLINGEN
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0b100d;
+    color: #f5f7f5;
+    min-height: 100vh;
+    line-height: 1.6;
+}
+
+/* =========================
+   HOOFDINHOUD
+========================= */
+
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 65px 25px;
+}
+
+main h2 {
+    font-size: 34px;
+    margin-bottom: 8px;
+}
+
+main > p {
+    color: #aab4ad;
+    font-size: 16px;
+    margin-bottom: 35px;
+}
+
+/* =========================
+   CRUD DASHBOARD
+========================= */
+
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+
+/* KAARTEN */
+
+.card {
+    background-color: #151e18;
+    border: 1px solid #29382e;
+    border-radius: 14px;
+    padding: 30px;
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #a3e635;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* CRUD LABEL */
+
+.card span {
+    display: inline-block;
+    color: #a3e635;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 14px;
+}
+
+/* TITELS EN TEKST */
+
+.card h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #aab4ad;
+    font-size: 15px;
+    margin-bottom: 24px;
+    min-height: 45px;
+}
+
+/* KNOPPEN */
+
+.card a {
+    display: inline-block;
+    background-color: #a3e635;
+    color: #172012;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 11px 20px;
+    border-radius: 7px;
+    transition: 0.2s ease;
+}
+
+.card a:hover {
+    background-color: #bef264;
+    transform: translateY(-2px);
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    text-align: center;
+    color: #78877e;
+    border-top: 1px solid #29382e;
+    padding: 22px;
+    margin-top: 30px;
+}
+
+/* Trainingen overzicht */
+
+.training-container {
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 30px;
+}
+
+.training-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.training-header h1 {
+    color: #ffffff;
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.training-header p {
+    color: #a0a0a0;
+    font-size: 15px;
+}
+
+.training-button {
+    background-color: #22c55e;
+    color: #08110b;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.training-button:hover {
+    background-color: #16a34a;
+}
+
+.training-table-container {
+    background-color: #151a17;
+    border: 1px solid #29332d;
+    border-radius: 12px;
+    overflow-x: auto;
+}
+
+.training-table {
+    width: 100%;
+    border-collapse: collapse;
+    color: #ffffff;
+}
+
+.training-table th {
+    background-color: #202923;
+    color: #22c55e;
+    text-align: left;
+    padding: 18px 15px;
+    font-size: 14px;
+}
+
+.training-table td {
+    padding: 18px 15px;
+    border-top: 1px solid #29332d;
+    font-size: 14px;
+}
+
+.training-table tbody tr {
+    transition: 0.2s;
+}
+
+.training-table tbody tr:hover {
+    background-color: #202923;
+}
+
+.back-button {
+    display: inline-block;
+    margin-top: 25px;
+    color: #22c55e;
+    text-decoration: none;
+}
+
+.back-button:hover {
+    color: #86efac;
+}
+
+/* Algemene pagina's */
+
+.page-container {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 30px;
+    color: #ffffff;
+}
+
+.page-container h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.page-header h1 {
+    margin-bottom: 10px;
+}
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.page-header .main-button {
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.page-header p {
+    margin-bottom: 0;
+}
+
+.page-container p {
+    color: #a0a0a0;
+    margin-bottom: 25px;
+}
+
+/* Formulieren */
+
+.form-container {
+    background-color: #151a17;
+    border: 1px solid #29332d;
+    border-radius: 12px;
+    padding: 30px;
+    max-width: 600px;
+}
+
+.form-container label {
+    display: block;
+    margin-bottom: 8px;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.form-container input,
+.form-container select,
+.form-container textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    background-color: #202923;
+    border: 1px solid #39483e;
+    border-radius: 7px;
+    color: #ffffff;
+    box-sizing: border-box;
+}
+
+.form-container input:focus,
+.form-container select:focus,
+.form-container textarea:focus {
+    outline: none;
+    border-color: #22c55e;
+}
+
+/* Verwijderknop */
+
+.delete-button {
+    background-color: #dc2626;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 7px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.delete-button:hover {
+    background-color: #b91c1c;
+}
+
+
+.main-button {
+    background-color: #22c55e;
+    color: #08110b;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 7px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.main-button:hover {
+    background-color: #16a34a;
+}
+
+.back-button {
+    display: inline-block;
+    margin-top: 20px;
+    color: #22c55e;
+    text-decoration: none;
+}
+
+.message {
+    background-color: #202923;
+    border: 1px solid #22c55e;
+    padding: 12px;
+    border-radius: 7px;
+    margin-bottom: 20px;
+}
+
+/* Mobiele weergave */
+
+@media (max-width: 768px) {
+    .training-container {
+        padding: 15px;
+    }
+
+    .training-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .training-header h1 {
+        font-size: 25px;
+    }
+}
+
+/* =========================
+   MOBIELE WEERGAVE
+========================= */
+
+@media (max-width: 700px) {
+
+    main {
+        padding: 40px 20px;
+    }
+
+    main h2 {
+        font-size: 27px;
+    }
+
+    .dashboard {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        padding: 24px;
+    }
+}
